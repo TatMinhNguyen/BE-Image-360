@@ -15,9 +15,9 @@ app.use(helmet());
 app.use(morgan("dev"));
 app.use(express.json());
 
-app.use("/api/location", locationRoutes);
-app.use("/api/panorama", panoramaRoutes);
-app.use("/api/upload", uploadRoutes);
+app.use("/api/admin/locations", locationRoutes);
+app.use("/api/admin/panoramas", panoramaRoutes);
+app.use("/api/admin/upload", uploadRoutes);
 app.use("/api/auth", authRoutes);
 
 module.exports = app;
